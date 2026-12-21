@@ -1,3 +1,12 @@
+CHANGES IN VERSION 1.51.0
+-------------------------
+
+NEW FEATURES
+
+    o Register the following NCBI assemblies for Danio rerio (zebrafish):
+      GRCz12tu (GCF_049306965.1) and GRCz12ab (GCA_052040795.1). See #115.
+
+
 CHANGES IN VERSION 1.50.0
 -------------------------
 

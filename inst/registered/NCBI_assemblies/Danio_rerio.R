@@ -30,6 +30,18 @@ ASSEMBLIES <- list(
          date="2017/05/09",
          extra_info=c(strain="Tuebingen"),
          assembly_accession="GCA_000002035.4",  # danRer11
+         circ_seqs="MT"),
+
+    list(assembly="GRCz12tu",
+         date="2025/04/04",
+         extra_info=c(strain="Tuebingen"),
+         assembly_accession="GCF_049306965.1",
+         circ_seqs="MT"),
+
+    list(assembly="GRCz12ab",
+         date="2025/08/15",
+         extra_info=c(strain="M-AB"),
+         assembly_accession="GCA_052040795.1",
          circ_seqs="MT")
 )
 
